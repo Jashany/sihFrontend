@@ -1,0 +1,1002 @@
+[
+  {
+    "role": "Student",
+    "awareness": "Not really",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "HR analytics dashboards",
+    "effectiveness": "Slightly effective",
+    "concern": "Lack of human touch",
+    "increase_use": "Yes, definitely",
+    "impact": "No noticeable change"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Yes, Very Aware",
+    "used": "Yes, occasionally",
+    "common_tech": "HR analytics dashboards",
+    "effectiveness": "Highly effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Yes, definitely",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Mid-Level Employee",
+    "awareness": "Not aware at all",
+    "used": "No, never",
+    "common_tech": "AI-based recruitment tools",
+    "effectiveness": "Slightly effective",
+    "concern": "Lack of human touch",
+    "increase_use": "Yes, but slowly",
+    "impact": "No noticeable change"
+  },
+  {
+    "role": "Student",
+    "awareness": "Yes, Very Aware",
+    "used": "No, never",
+    "common_tech": "HR chatbots for employee queries",
+    "effectiveness": "Moderately effective",
+    "concern": "Lack of human touch",
+    "increase_use": "Yes, but slowly",
+    "impact": "No noticeable change"
+  },
+  {
+    "role": "Student",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Yes, frequently",
+    "common_tech": "AI-based recruitment tools",
+    "effectiveness": "Moderately effective",
+    "concern": "High cost of implementation",
+    "increase_use": "Yes, definitely",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Not really",
+    "used": "Yes, occasionally",
+    "common_tech": "Not sure",
+    "effectiveness": "Slightly effective",
+    "concern": "No major concerns",
+    "increase_use": "Yes, definitely",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Senior-Level Employee",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Yes, frequently",
+    "common_tech": "Not sure",
+    "effectiveness": "Slightly effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Yes, definitely",
+    "impact": "Makes the experience worse"
+  },
+  {
+    "role": "Senior-Level Employee",
+    "awareness": "Not really",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "Attendance/biometric tools",
+    "effectiveness": "Slightly effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Yes, but slowly",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Not really",
+    "used": "Yes, occasionally",
+    "common_tech": "Attendance/biometric tools",
+    "effectiveness": "Moderately effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Yes, definitely",
+    "impact": "No noticeable change"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Not really",
+    "used": "No, never",
+    "common_tech": "HR analytics dashboards",
+    "effectiveness": "Slightly effective",
+    "concern": "High cost of implementation",
+    "increase_use": "Yes, but slowly",
+    "impact": "No noticeable change"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Not really",
+    "used": "No, never",
+    "common_tech": "AI-based recruitment tools",
+    "effectiveness": "Moderately effective",
+    "concern": "No major concerns",
+    "increase_use": "Not sure",
+    "impact": "No noticeable change"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Not aware at all",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "HR analytics dashboards",
+    "effectiveness": "Not effective",
+    "concern": "No major concerns",
+    "increase_use": "Yes, definitely",
+    "impact": "Greatly improves the employee experience"
+  },
+  {
+    "role": "Mid-Level Employee",
+    "awareness": "Not really",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "AI-based recruitment tools",
+    "effectiveness": "Moderately effective",
+    "concern": "Job replacement by AI",
+    "increase_use": "Yes, definitely",
+    "impact": "No noticeable change"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Not really",
+    "used": "Yes, frequently",
+    "common_tech": "Learning & development platforms",
+    "effectiveness": "Slightly effective",
+    "concern": "Lack of human touch",
+    "increase_use": "Yes, but slowly",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Yes, Very Aware",
+    "used": "No, never",
+    "common_tech": "AI-based recruitment tools",
+    "effectiveness": "Slightly effective",
+    "concern": "No major concerns",
+    "increase_use": "Yes, definitely",
+    "impact": "No noticeable change"
+  },
+  {
+    "role": "Student",
+    "awareness": "Not really",
+    "used": "No, never",
+    "common_tech": "Attendance/biometric tools",
+    "effectiveness": "Moderately effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Not sure",
+    "impact": "Makes the experience worse"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Yes, Very Aware",
+    "used": "Yes, occasionally",
+    "common_tech": "Not sure",
+    "effectiveness": "Moderately effective",
+    "concern": "Lack of human touch",
+    "increase_use": "Yes, but slowly",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Student",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "No, never",
+    "common_tech": "Attendance/biometric tools",
+    "effectiveness": "Moderately effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Yes, definitely",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Mid-Level Employee",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "HR analytics dashboards",
+    "effectiveness": "Moderately effective",
+    "concern": "No major concerns",
+    "increase_use": "Yes, but slowly",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Student",
+    "awareness": "Not really",
+    "used": "Yes, frequently",
+    "common_tech": "Not sure",
+    "effectiveness": "Moderately effective",
+    "concern": "High cost of implementation",
+    "increase_use": "No, human processes are better",
+    "impact": "Greatly improves the employee experience"
+  },
+  {
+    "role": "Mid-Level Employee",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Yes, occasionally",
+    "common_tech": "Not sure",
+    "effectiveness": "Slightly effective",
+    "concern": "Not sure",
+    "increase_use": "Yes, but slowly",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Student",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Yes, frequently",
+    "common_tech": "HR analytics dashboards",
+    "effectiveness": "Slightly effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Yes, definitely",
+    "impact": "Not sure"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Not aware at all",
+    "used": "Yes, occasionally",
+    "common_tech": "HR chatbots for employee queries",
+    "effectiveness": "Slightly effective",
+    "concern": "Not sure",
+    "increase_use": "Yes, definitely",
+    "impact": "No noticeable change"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Yes, frequently",
+    "common_tech": "Learning & development platforms",
+    "effectiveness": "Slightly effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Yes, definitely",
+    "impact": "No noticeable change"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Not aware at all",
+    "used": "Yes, frequently",
+    "common_tech": "AI-based recruitment tools",
+    "effectiveness": "Highly effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Yes, but slowly",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "No, never",
+    "common_tech": "Attendance/biometric tools",
+    "effectiveness": "Slightly effective",
+    "concern": "Lack of human touch",
+    "increase_use": "Not sure",
+    "impact": "No noticeable change"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Not aware at all",
+    "used": "Yes, occasionally",
+    "common_tech": "HR chatbots for employee queries",
+    "effectiveness": "No idea",
+    "concern": "Job replacement by AI",
+    "increase_use": "Not sure",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Mid-Level Employee",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "No, never",
+    "common_tech": "HR chatbots for employee queries",
+    "effectiveness": "Moderately effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Yes, definitely",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Student",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Yes, occasionally",
+    "common_tech": "AI-based recruitment tools",
+    "effectiveness": "Highly effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Yes, definitely",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Student",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "HR chatbots for employee queries",
+    "effectiveness": "Not effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Not sure",
+    "impact": "Greatly improves the employee experience"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Yes, Very Aware",
+    "used": "Yes, occasionally",
+    "common_tech": "HR chatbots for employee queries",
+    "effectiveness": "Moderately effective",
+    "concern": "Lack of human touch",
+    "increase_use": "Yes, definitely",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Senior-Level Employee",
+    "awareness": "Not really",
+    "used": "No, never",
+    "common_tech": "HR chatbots for employee queries",
+    "effectiveness": "Slightly effective",
+    "concern": "Not sure",
+    "increase_use": "No, human processes are better",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Senior-Level Employee",
+    "awareness": "Not aware at all",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "Learning & development platforms",
+    "effectiveness": "Slightly effective",
+    "concern": "Not sure",
+    "increase_use": "Yes, definitely",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Student",
+    "awareness": "Not aware at all",
+    "used": "Yes, frequently",
+    "common_tech": "AI-based recruitment tools",
+    "effectiveness": "Moderately effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Yes, but slowly",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Senior-Level Employee",
+    "awareness": "Not aware at all",
+    "used": "Yes, occasionally",
+    "common_tech": "AI-based recruitment tools",
+    "effectiveness": "Slightly effective",
+    "concern": "Not sure",
+    "increase_use": "Yes, but slowly",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Senior-Level Employee",
+    "awareness": "Yes, Very Aware",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "AI-based recruitment tools",
+    "effectiveness": "Not effective",
+    "concern": "Lack of human touch",
+    "increase_use": "Yes, definitely",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Student",
+    "awareness": "Not really",
+    "used": "No, never",
+    "common_tech": "HR analytics dashboards",
+    "effectiveness": "Moderately effective",
+    "concern": "Job replacement by AI",
+    "increase_use": "Not sure",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Student",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Yes, frequently",
+    "common_tech": "AI-based recruitment tools",
+    "effectiveness": "Moderately effective",
+    "concern": "Not sure",
+    "increase_use": "Not sure",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Not really",
+    "used": "Yes, occasionally",
+    "common_tech": "AI-based recruitment tools",
+    "effectiveness": "Moderately effective",
+    "concern": "High cost of implementation",
+    "increase_use": "Yes, but slowly",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Not aware at all",
+    "used": "Yes, frequently",
+    "common_tech": "Learning & development platforms",
+    "effectiveness": "Slightly effective",
+    "concern": "High cost of implementation",
+    "increase_use": "Yes, but slowly",
+    "impact": "No noticeable change"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "Learning & development platforms",
+    "effectiveness": "Moderately effective",
+    "concern": "Lack of human touch",
+    "increase_use": "Not sure",
+    "impact": "Greatly improves the employee experience"
+  },
+  {
+    "role": "Mid-Level Employee",
+    "awareness": "Not really",
+    "used": "No, never",
+    "common_tech": "HR analytics dashboards",
+    "effectiveness": "Moderately effective",
+    "concern": "Job replacement by AI",
+    "increase_use": "No, human processes are better",
+    "impact": "Greatly improves the employee experience"
+  },
+  {
+    "role": "Mid-Level Employee",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Yes, occasionally",
+    "common_tech": "HR analytics dashboards",
+    "effectiveness": "Moderately effective",
+    "concern": "Job replacement by AI",
+    "increase_use": "No, human processes are better",
+    "impact": "No noticeable change"
+  },
+  {
+    "role": "Student",
+    "awareness": "Not really",
+    "used": "Yes, frequently",
+    "common_tech": "HR analytics dashboards",
+    "effectiveness": "Moderately effective",
+    "concern": "Lack of human touch",
+    "increase_use": "Not sure",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Senior-Level Employee",
+    "awareness": "Yes, Very Aware",
+    "used": "Yes, occasionally",
+    "common_tech": "Not sure",
+    "effectiveness": "Slightly effective",
+    "concern": "Job replacement by AI",
+    "increase_use": "Yes, definitely",
+    "impact": "Greatly improves the employee experience"
+  },
+  {
+    "role": "Senior-Level Employee",
+    "awareness": "Not really",
+    "used": "No, never",
+    "common_tech": "Learning & development platforms",
+    "effectiveness": "Not effective",
+    "concern": "Job replacement by AI",
+    "increase_use": "Yes, but slowly",
+    "impact": "No noticeable change"
+  },
+  {
+    "role": "Student",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "No, never",
+    "common_tech": "HR chatbots for employee queries",
+    "effectiveness": "Moderately effective",
+    "concern": "Not sure",
+    "increase_use": "Yes, definitely",
+    "impact": "Greatly improves the employee experience"
+  },
+  {
+    "role": "Mid-Level Employee",
+    "awareness": "Yes, Very Aware",
+    "used": "Yes, frequently",
+    "common_tech": "AI-based recruitment tools",
+    "effectiveness": "No idea",
+    "concern": "Not sure",
+    "increase_use": "Yes, definitely",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Yes, Very Aware",
+    "used": "No, never",
+    "common_tech": "HR analytics dashboards",
+    "effectiveness": "Moderately effective",
+    "concern": "No major concerns",
+    "increase_use": "Yes, but slowly",
+    "impact": "Not sure"
+  },
+  {
+    "role": "Student",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "HR analytics dashboards",
+    "effectiveness": "Highly effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Not sure",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Mid-Level Employee",
+    "awareness": "Not really",
+    "used": "Yes, occasionally",
+    "common_tech": "HR chatbots for employee queries",
+    "effectiveness": "No idea",
+    "concern": "Not sure",
+    "increase_use": "No, human processes are better",
+    "impact": "No noticeable change"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Not aware at all",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "AI-based recruitment tools",
+    "effectiveness": "Slightly effective",
+    "concern": "Lack of human touch",
+    "increase_use": "Yes, definitely",
+    "impact": "Greatly improves the employee experience"
+  },
+  {
+    "role": "Student",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "Learning & development platforms",
+    "effectiveness": "Highly effective",
+    "concern": "Lack of human touch",
+    "increase_use": "Yes, but slowly",
+    "impact": "Makes the experience worse"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Yes, Very Aware",
+    "used": "No, never",
+    "common_tech": "Not sure",
+    "effectiveness": "Moderately effective",
+    "concern": "High cost of implementation",
+    "increase_use": "Yes, definitely",
+    "impact": "Greatly improves the employee experience"
+  },
+  {
+    "role": "Senior-Level Employee",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "HR analytics dashboards",
+    "effectiveness": "Slightly effective",
+    "concern": "Not sure",
+    "increase_use": "Yes, definitely",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Student",
+    "awareness": "Yes, Very Aware",
+    "used": "No, never",
+    "common_tech": "Not sure",
+    "effectiveness": "Moderately effective",
+    "concern": "High cost of implementation",
+    "increase_use": "Yes, definitely",
+    "impact": "Greatly improves the employee experience"
+  },
+  {
+    "role": "Mid-Level Employee",
+    "awareness": "Not really",
+    "used": "No, never",
+    "common_tech": "Learning & development platforms",
+    "effectiveness": "Slightly effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Yes, but slowly",
+    "impact": "Greatly improves the employee experience"
+  },
+  {
+    "role": "Student",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Yes, occasionally",
+    "common_tech": "HR chatbots for employee queries",
+    "effectiveness": "Moderately effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Yes, but slowly",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Mid-Level Employee",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "No, never",
+    "common_tech": "HR chatbots for employee queries",
+    "effectiveness": "No idea",
+    "concern": "Lack of human touch",
+    "increase_use": "Not sure",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Student",
+    "awareness": "Yes, Very Aware",
+    "used": "Yes, frequently",
+    "common_tech": "Not sure",
+    "effectiveness": "Moderately effective",
+    "concern": "Lack of human touch",
+    "increase_use": "Not sure",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Student",
+    "awareness": "Not aware at all",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "HR chatbots for employee queries",
+    "effectiveness": "Highly effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Yes, but slowly",
+    "impact": "No noticeable change"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "AI-based recruitment tools",
+    "effectiveness": "Slightly effective",
+    "concern": "Not sure",
+    "increase_use": "Yes, but slowly",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Mid-Level Employee",
+    "awareness": "Not really",
+    "used": "No, never",
+    "common_tech": "HR chatbots for employee queries",
+    "effectiveness": "Moderately effective",
+    "concern": "No major concerns",
+    "increase_use": "Yes, definitely",
+    "impact": "Not sure"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "Attendance/biometric tools",
+    "effectiveness": "Slightly effective",
+    "concern": "Not sure",
+    "increase_use": "Not sure",
+    "impact": "No noticeable change"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Yes, Very Aware",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "Attendance/biometric tools",
+    "effectiveness": "Moderately effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Yes, definitely",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Student",
+    "awareness": "Not aware at all",
+    "used": "No, never",
+    "common_tech": "Learning & development platforms",
+    "effectiveness": "Not effective",
+    "concern": "Lack of human touch",
+    "increase_use": "Yes, definitely",
+    "impact": "Not sure"
+  },
+  {
+    "role": "Mid-Level Employee",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "No, never",
+    "common_tech": "AI-based recruitment tools",
+    "effectiveness": "Slightly effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Not sure",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Mid-Level Employee",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "No, never",
+    "common_tech": "AI-based recruitment tools",
+    "effectiveness": "Highly effective",
+    "concern": "Lack of human touch",
+    "increase_use": "Yes, but slowly",
+    "impact": "Greatly improves the employee experience"
+  },
+  {
+    "role": "Mid-Level Employee",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Yes, frequently",
+    "common_tech": "HR chatbots for employee queries",
+    "effectiveness": "Slightly effective",
+    "concern": "Job replacement by AI",
+    "increase_use": "Yes, definitely",
+    "impact": "Makes the experience worse"
+  },
+  {
+    "role": "Mid-Level Employee",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "HR chatbots for employee queries",
+    "effectiveness": "Moderately effective",
+    "concern": "Job replacement by AI",
+    "increase_use": "Yes, definitely",
+    "impact": "Not sure"
+  },
+  {
+    "role": "Mid-Level Employee",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "No, never",
+    "common_tech": "HR analytics dashboards",
+    "effectiveness": "Moderately effective",
+    "concern": "High cost of implementation",
+    "increase_use": "Yes, but slowly",
+    "impact": "Not sure"
+  },
+  {
+    "role": "Senior-Level Employee",
+    "awareness": "Yes, Very Aware",
+    "used": "Yes, occasionally",
+    "common_tech": "AI-based recruitment tools",
+    "effectiveness": "No idea",
+    "concern": "Job replacement by AI",
+    "increase_use": "Yes, but slowly",
+    "impact": "Not sure"
+  },
+  {
+    "role": "Student",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Yes, frequently",
+    "common_tech": "Learning & development platforms",
+    "effectiveness": "Highly effective",
+    "concern": "Lack of human touch",
+    "increase_use": "Yes, but slowly",
+    "impact": "Not sure"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "Not sure",
+    "effectiveness": "Highly effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Yes, but slowly",
+    "impact": "Not sure"
+  },
+  {
+    "role": "Mid-Level Employee",
+    "awareness": "Yes, Very Aware",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "AI-based recruitment tools",
+    "effectiveness": "Slightly effective",
+    "concern": "High cost of implementation",
+    "increase_use": "Not sure",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Not really",
+    "used": "Yes, occasionally",
+    "common_tech": "Not sure",
+    "effectiveness": "Highly effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Yes, but slowly",
+    "impact": "Greatly improves the employee experience"
+  },
+  {
+    "role": "Senior-Level Employee",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "No, never",
+    "common_tech": "HR analytics dashboards",
+    "effectiveness": "Moderately effective",
+    "concern": "Not sure",
+    "increase_use": "Not sure",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Student",
+    "awareness": "Yes, Very Aware",
+    "used": "No, never",
+    "common_tech": "HR chatbots for employee queries",
+    "effectiveness": "Slightly effective",
+    "concern": "Job replacement by AI",
+    "increase_use": "Yes, but slowly",
+    "impact": "No noticeable change"
+  },
+  {
+    "role": "Student",
+    "awareness": "Yes, Very Aware",
+    "used": "No, never",
+    "common_tech": "Attendance/biometric tools",
+    "effectiveness": "Moderately effective",
+    "concern": "No major concerns",
+    "increase_use": "No, human processes are better",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Mid-Level Employee",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "Learning & development platforms",
+    "effectiveness": "Moderately effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Not sure",
+    "impact": "No noticeable change"
+  },
+  {
+    "role": "Student",
+    "awareness": "Yes, Very Aware",
+    "used": "Yes, occasionally",
+    "common_tech": "HR chatbots for employee queries",
+    "effectiveness": "Moderately effective",
+    "concern": "Lack of human touch",
+    "increase_use": "Yes, but slowly",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Yes, Very Aware",
+    "used": "Yes, occasionally",
+    "common_tech": "Not sure",
+    "effectiveness": "Slightly effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Yes, but slowly",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Not aware at all",
+    "used": "Yes, frequently",
+    "common_tech": "Attendance/biometric tools",
+    "effectiveness": "Moderately effective",
+    "concern": "Job replacement by AI",
+    "increase_use": "Yes, definitely",
+    "impact": "Not sure"
+  },
+  {
+    "role": "Senior-Level Employee",
+    "awareness": "Not really",
+    "used": "No, never",
+    "common_tech": "Attendance/biometric tools",
+    "effectiveness": "Slightly effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Yes, definitely",
+    "impact": "No noticeable change"
+  },
+  {
+    "role": "Student",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Yes, occasionally",
+    "common_tech": "Attendance/biometric tools",
+    "effectiveness": "No idea",
+    "concern": "Job replacement by AI",
+    "increase_use": "Not sure",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Senior-Level Employee",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "No, never",
+    "common_tech": "HR analytics dashboards",
+    "effectiveness": "No idea",
+    "concern": "No major concerns",
+    "increase_use": "Yes, but slowly",
+    "impact": "Greatly improves the employee experience"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Yes, Very Aware",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "Learning & development platforms",
+    "effectiveness": "No idea",
+    "concern": "Lack of human touch",
+    "increase_use": "Yes, but slowly",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Student",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Yes, frequently",
+    "common_tech": "HR chatbots for employee queries",
+    "effectiveness": "Moderately effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Yes, but slowly",
+    "impact": "Greatly improves the employee experience"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Not really",
+    "used": "Yes, occasionally",
+    "common_tech": "HR chatbots for employee queries",
+    "effectiveness": "Slightly effective",
+    "concern": "Data privacy issues",
+    "increase_use": "No, human processes are better",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "No, never",
+    "common_tech": "AI-based recruitment tools",
+    "effectiveness": "Slightly effective",
+    "concern": "Not sure",
+    "increase_use": "Yes, definitely",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Student",
+    "awareness": "Not really",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "Learning & development platforms",
+    "effectiveness": "Moderately effective",
+    "concern": "High cost of implementation",
+    "increase_use": "Not sure",
+    "impact": "Not sure"
+  },
+  {
+    "role": "Senior-Level Employee",
+    "awareness": "Heard about them but not sure how they work",
+    "used": "Yes, occasionally",
+    "common_tech": "AI-based recruitment tools",
+    "effectiveness": "Moderately effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Yes, but slowly",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Mid-Level Employee",
+    "awareness": "Not really",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "Attendance/biometric tools",
+    "effectiveness": "Moderately effective",
+    "concern": "High cost of implementation",
+    "increase_use": "No, human processes are better",
+    "impact": "Greatly improves the employee experience"
+  },
+  {
+    "role": "Senior-Level Employee",
+    "awareness": "Not really",
+    "used": "Yes, occasionally",
+    "common_tech": "HR analytics dashboards",
+    "effectiveness": "Highly effective",
+    "concern": "Data privacy issues",
+    "increase_use": "Yes, definitely",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Not really",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "HR analytics dashboards",
+    "effectiveness": "Highly effective",
+    "concern": "Lack of human touch",
+    "increase_use": "Yes, but slowly",
+    "impact": "Makes the experience worse"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Yes, Very Aware",
+    "used": "No, never",
+    "common_tech": "Learning & development platforms",
+    "effectiveness": "Slightly effective",
+    "concern": "Lack of human touch",
+    "increase_use": "Yes, but slowly",
+    "impact": "Not sure"
+  },
+  {
+    "role": "Student",
+    "awareness": "Not really",
+    "used": "Yes, occasionally",
+    "common_tech": "Learning & development platforms",
+    "effectiveness": "Moderately effective",
+    "concern": "Data privacy issues",
+    "increase_use": "No, human processes are better",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Student",
+    "awareness": "Not really",
+    "used": "Yes, frequently",
+    "common_tech": "HR analytics dashboards",
+    "effectiveness": "Highly effective",
+    "concern": "No major concerns",
+    "increase_use": "Yes, definitely",
+    "impact": "Improves it to some extent"
+  },
+  {
+    "role": "Intern / Entry-Level Employee",
+    "awareness": "Yes, Very Aware",
+    "used": "Only during job applications (like online tests or ATS)",
+    "common_tech": "Not sure",
+    "effectiveness": "Moderately effective",
+    "concern": "Lack of human touch",
+    "increase_use": "No, human processes are better",
+    "impact": "Greatly improves the employee experience"
+  },
+  {
+    "role": "Student",
+    "awareness": "Yes, Very Aware",
+    "used": "Yes, occasionally",
+    "common_tech": "Attendance/biometric tools",
+    "effectiveness": "No idea",
+    "concern": "Lack of human touch",
+    "increase_use": "Not sure",
+    "impact": "Improves it to some extent"
+  }
+]
